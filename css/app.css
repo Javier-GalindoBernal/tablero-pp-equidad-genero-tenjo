@@ -596,5 +596,3 @@ a.ico-btn{text-decoration:none}
 @media (max-width:900px){.row.c5e{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.row.c5e{grid-template-columns:1fr}}
 @media (max-width:1680px){.top{flex-wrap:wrap}.ttl{flex-basis:100%}}
-/* Este tablero usa el video sin voz: se ocultan los controles de sonido */
-.jw-sonido,.jw-escucha,.ia-bsonido{display:none!important}
